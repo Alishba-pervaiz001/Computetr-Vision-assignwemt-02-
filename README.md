@@ -1,9 +1,15 @@
 # Computetr-Vision-assignwemt-02-
-Name: Alishba Pervaiz
-ID: F2023376434
-SMALL OBJECT DETECTION
-USING YOLOv8
-Baseline vs Fine-Tuned Model on the VisDrone Dataset
+
+****Name**: **Alishba** **Pervaiz**
+
+****ID**: **F2023376434**
+
+**SMALL** **OBJECT** **DETECTION**
+
+**USING** **YOLOv8**
+
+**Baseline** **vs** **Fine**-**Tuned** **Model** **on** **the** **VisDrone** **Dataset**
+
 Abstract
 This project applies YOLOv8n to object detection in drone-view images from the VisDrone2019-DET dataset. A pretrained YOLOv8n model was used as the baseline, while a second YOLOv8n model was fine-tuned on the VisDrone training split. The fine-tuned model was trained for 30 epochs at 640-pixel image size. The final model was evaluated on the labeled test-dev split, and visual predictions were generated for the same five sample images using both models. A separate 100-image comparison records detection counts and inference speed. The results show that fine-tuning adapts the detector to VisDrone classes, although small and crowded objects remain challenging.
 1. Introduction and Problem Statement
